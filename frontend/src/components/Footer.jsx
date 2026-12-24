@@ -1,7 +1,7 @@
-// Update these values with your actual name and roll number before submission
-const STUDENT_NAME = import.meta.env.VITE_STUDENT_NAME || "Your Name";
+const STUDENT_NAME =
+  import.meta.env.VITE_STUDENT_NAME || "Avinash Lal Chaurasia";
 const STUDENT_ROLL_NUMBER =
-  import.meta.env.VITE_STUDENT_ROLL_NUMBER || "Your Roll Number";
+  import.meta.env.VITE_STUDENT_ROLL_NUMBER || "2500320100352";
 
 const Footer = () => {
   return (
