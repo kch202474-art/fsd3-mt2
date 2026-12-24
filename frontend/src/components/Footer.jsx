@@ -1,5 +1,5 @@
 const STUDENT_NAME =
-  import.meta.env.VITE_STUDENT_NAME || "Avinash Lal Chaurasia";
+  import.meta.env.VITE_STUDENT_NAME || "AVINASH LAL CHAURASIA";
 const STUDENT_ROLL_NUMBER =
   import.meta.env.VITE_STUDENT_ROLL_NUMBER || "2500320100352";
 

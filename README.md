@@ -1,3 +1,7 @@
+**Backend Deployment Link:** [https://fsd3-mt2-2-y51n.onrender.com](https://fsd3-mt2-2-y51n.onrender.com)
+
+**Frontend Deployment Link:** [https://fsd3-mt2-1-ogqf.onrender.com](https://fsd3-mt2-1-ogqf.onrender.com)
+
 # Campus Event Registration System
 
 Full Stack Development – MT2 Practical Examination project built with **React.js (Vite)**, **Node.js**, **Express.js**, **MongoDB**, and **Mongoose**.
